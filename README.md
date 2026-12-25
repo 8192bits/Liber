@@ -81,7 +81,7 @@ Copyright © 2026 8192bits
 
 Anyone may use, copy, modify and share Liber free of charge, under these conditions:
 
-1. **Credit is required**: every copy or modified version must name "Det" as the original author and keep this license. Changes must be stated.
+1. **Credit is required**: every copy or modified version must name "8192bits" as the original author and keep this license. Changes must be stated.
 2. **No resale**: selling Liber or a modified version, alone or as part of a paid product, is forbidden.
 
 The software is provided "as is", without warranty of any kind. The author is not liable for any damage arising from its use.
