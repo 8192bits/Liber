@@ -16,8 +16,8 @@
 - Zoom, clickable links, jump back
 - Portable: no installation required, no configuration files written
 
-<p align="center">
-  <img src="assets/showcase.gif" alt="Liber demo" width="700">
+<p>
+  <img src="assets/showcase.gif" alt="Liber demo" width="1300">
 </p>
 
 ## Portable release (x86_64)
