@@ -1,12 +1,24 @@
-# Liber
+<p align="center">
+<img src="./assets/Liber.png" alt="Showcase" width="300"/>
+</p>
 
-A book-style PDF reader for Linux, written in C with GTK3 and Poppler.
+<p align="center">
+<img src="./assets/Title.png" alt="Showcase" width="150"/>
+</p>
+
+<p align="center">
+  A book-style PDF reader for Linux, written in C with GTK3 and Poppler.
+</p>
 
 ## Features
 
 - Two-page spread with a page-turn animation
 - Zoom, clickable links, jump back
 - Portable: no installation required, no configuration files written
+
+<p align="center">
+  <img src="assets/showcase.gif" alt="Liber demo" width="700">
+</p>
 
 ## Portable release (x86_64)
 
